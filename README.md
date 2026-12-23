@@ -35,6 +35,12 @@ A comprehensive academic project applying Python programming and analytical tech
 
 [Explore Capstone →](https://github.com/morschel7/ism2411-capstone-finance)
 
+### Applied Microeconomics & Policy Analysis
+
+Two academic papers exploring housing affordability, rent control, and university parking through supply and demand, market efficiency, and economic incentives. Each examines real-world policy trade-offs and proposes potential solutions.
+
+[Explore Economic Research →](https://github.com/morschel7/morschel-python-portfolio/tree/main/economics)
+
 ### USD/BRL Exchange Rate Analysis
 
 Independent financial research examining historical currency fluctuations and their impact on Brazilian students studying in the United States.
