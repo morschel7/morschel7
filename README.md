@@ -23,6 +23,12 @@ My goal is to combine financial knowledge with technical expertise to better und
 
 ## Featured Projects
 
+### The Cost of Studying Abroad | USD/BRL, 2015–2025
+
+As a Brazilian student in the US, I wanted to know how much a family could save by buying dollars before tuition was due. I used Python to simulate 20 semester payments of US$10,000. Buying dollars in 12 monthly installments cost less in 11 cases and more in nine.
+
+[Read the paper (PDF) →](https://github.com/morschel7/brl-usd-exchange-rate-analysis/blob/main/reports/USD-BRL-Research.pdf) · [Explore the research →](https://github.com/morschel7/brl-usd-exchange-rate-analysis)
+
 ### Python & Financial Analytics Portfolio
 
 A collection of Python projects covering financial calculations, business automation, data analysis, profitability, and visualization.
@@ -40,12 +46,6 @@ A comprehensive academic project applying Python programming and analytical tech
 Two academic papers exploring housing affordability, rent control, and university parking through supply and demand, market efficiency, and economic incentives. Each examines real-world policy trade-offs and proposes potential solutions.
 
 [Explore Economic Research →](https://github.com/morschel7/morschel-python-portfolio/tree/main/economics)
-
-### USD/BRL Exchange Rate Analysis
-
-Independent financial research examining historical currency fluctuations and their impact on Brazilian students studying in the United States.
-
-**Status:** In development
 
 ---
 
